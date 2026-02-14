@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keychain-store"
+version = "0.1.0"
+description = "Reusable macOS biometric keychain storage helper"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Jeff Harris" }
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: MacOS :: MacOS X",
+  "License :: OSI Approved :: MIT License"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"keychain_store" = ["helpers/*.swift"]
