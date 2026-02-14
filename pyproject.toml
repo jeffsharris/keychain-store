@@ -7,7 +7,7 @@ name = "keychain-store"
 version = "0.1.0"
 description = "Reusable macOS biometric keychain storage helper"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.9"
 authors = [
   { name = "Jeff Harris" }
 ]

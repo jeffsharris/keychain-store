@@ -13,7 +13,7 @@ Reusable macOS Keychain secret storage with biometric-gated reads and an auth re
 ## Install
 
 ```bash
-pip install -e /Users/jeffharris/code/keychain-store
+pip install /Users/jeffharris/code/keychain-store
 ```
 
 ## Usage
